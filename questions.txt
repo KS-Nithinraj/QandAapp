@@ -1,0 +1,87 @@
+Command to print current working directory?|pwd
+Command to show current date and time?|date
+Command used to list files and directories in a directory?|ls
+Command to list all files and directories in a directory including hidden files?|ls -a (show only list) OR ll -a (list with details)
+Command to list files and directories with all details?|ls -l (show just normal files and directories) OR ll (long list with details including hidden files and directories)
+Command used to know the current logged-in user?|whoami - this will show root or any other user like ubuntu
+Command to change directory?|cd
+Command to change directory two steps back from the current directory?|cd ../..
+What is Absolute Path and Relative Path?|Absolute Path: The complete path from the root directory (/) to a file or folder, Relative Path: The path relative to your current working directory
+Command used to create a directory with example?|mkdir eg: mkdir Dir
+Command to create a file?|touch eg: touch filename
+Command to create directories inside directories?|mkdir -p eg: mkdir -p dir1/dir2/dir3
+Command to create multiple files in a single command?|touch file1.txt file2.txt file3.txt file4.txt OR touch file{1..4}.txt
+What command is used to display information about other commands in Linux?|--help eg: ls --help ==> this will show the usage and information of ls.
+What is the difference between man and --help?|man -- Gives detailed information, including description, options, examples. --help -- Shows a short summary of how to use a command.
+What command is used to find the location of an executable file in Linux?|which eg: which ls (This will display /usr/bin/ls).
+What is 'whatis' command used for?|For one-line description eg: whatis ls (This will display: ls (1) - list directory contents).
+Command used to view and edit files?|vim, vi, nano
+Three modes of vim?|Command mode, Insertion mode, Execution mode.
+How to save a file in vim?|Press Esc, then type :wq!
+How to exit without saving in vim?|Press Esc, then type :q!
+Command used to view content in a file?|cat eg: cat filename
+Command used to count the number of lines in a file?|cat -n filename ==> This will show all lines and count like 1 2 3 4 5 ...
+Command used to copy a file?|cp filename destination eg: cp file1 /root/dir1/
+Command used to copy a directory?|cp -r directory destination eg: cp -r folder /root/dir/
+Command used to delete an empty file?|rm
+Command to delete an empty directory?|rmdir
+Command used to delete a file with content?|rm -rf
+Command to delete a directory with content?|rm -rf OR rm -rvf
+Command used to print the first 3 lines of a file?|head -n3 filename
+Command to print the last 4 lines of a file?|tail -n4 filename
+Command used to check memory space?|free
+Command used to check memory space in human-readable format including swap?|free -h
+What is uptime and what is the command used to find the uptime?|uptime, In Linux, uptime means how long the system has been running since the last reboot.
+What is load average and how to find load average?|uptime OR w, Load average is the number of processes using or waiting for the CPU.
+Command to find the last executed commands?|history
+How to execute one of the commands shown in history?|In history it will show all executed commands with numbers.To execute any one command, type !(number of command in the list) eg: !8.
+Command used to clear history?|history -c
+Command to find all files in a location eg:/test?|find /test -type f
+Command to find all directories in a location eg:/test?|find /test -type d
+Command to find all symbolic links in a location eg:/test?|find /test -type l
+Command to find a file using a file name  eg: file name=log5.txt & location=/test?|find /test -type f -name log5.txt
+Command to find a directory using the directory name  eg: directory name=dir4 & location=/test?|find /test -type d -name dir4
+Command to find a file or directory using name, without giving type?|find /test -name (filename/dirname)
+Command to find all files with their size eg: Below 100MB and Above 100MB?|find /test -size -100M (Below)    &     find /test -size +100M (Above)
+Command to find the files modified within the last 7 days?|find /test -mtime -7
+Command to find the files modified before 20 days?|find /test -mtime +20
+Command to find the files with specific permission eg:-rw-r--r--?|find /test -type f -perm 644
+Command to find the directories with specific permission eg:drwxr-xr-x?|find /test -type d -perm 755
+Command to find a file or directory using the owner eg: root?|find /test -type f -user root   &   find /test -type d -user root
+Command to find a file or directory using the group eg: root?|find /test -type f -group root   &   find /test -type d -group root
+Command to find the empty files and directories in a path eg:/test?|find /test -type f -empty   &   find /test -type d -empty
+Command to delete all files and directories in a directory?|rm -rf dir/*
+Command to delete all files and directories starting with any keyword eg: start with 'g'?|rm -rf dir/g*
+Three types of users in Linux?|Super user/root user, System user, Regular user
+UID of Super user/root user in CentOS 7?|0
+UID of System user in CentOS 7?|1-999
+UID of Regular user in CentOS 7?|1000-infinity
+Which files in Linux store user account and group information along with their encrypted passwords?|/etc/passwd, /etc/shadow, /etc/group, /etc/gshadow
+What is /etc/passwd?|Stores user account details like username, UID, GID, home directory, and shell. Syntax==username:password:UID:GID:comment:home_directory:shell
+What is /etc/shadow?|Stores encrypted user passwords and password-related details like expiry and last change date. Syntax==username:password:last_change:min:max:warn:inactive:expire
+What is /etc/group?|Stores group information, including group name, GID, and group members. Syntax==group_name:password:GID:members
+What is /etc/gshadow?|Stores secure group information, including encrypted group passwords and group administrators. Syntax==group_name:password:administrators:members
+Command to add user?|useradd username
+Command to set password?|passwd username (If we need to set a password for the same user you are using, 'passwd' only — no need to mention the username)
+Command to check the UID and GID of a user?|id username
+Command to change username?|usermod -l <newname> <oldname> eg: usermod -l nithin user
+Command used to change password?|usermod -p <newpass> <username>
+Command used to change UID?|usermod -u <newUID> <username> eg: usermod -u 1002 new1
+Command used to change GID?|usermod -g <newGID> <username> eg: usermod -g 1002 new1
+What is shell?|A shell in Linux is a program that lets you type commands to talk to the operating system. It takes your commands, runs them, and shows the output.
+What is kernel?|The kernel is the core of Linux that controls the computer’s hardware and helps software run properly.
+Command used to switch user?|su - eg: su - username
+How to log out from a user?|Ctrl + D
+Command to change shell?|usermod -s /bin/sh <username>
+Command to block and unblock user?|usermod -L username & usermod -U username
+Command used to block and unblock a user using password?|passwd -l username & passwd -u username
+Command used to lock a user using nologin?|usermod -s /sbin/nologin username
+Command used to create a new group?|groupadd groupname
+Command used to add a user to a group?|usermod -aG groupname username
+Command used to list members in a group?|groupmems -l g groupname
+Command used to change the home directory of a user?|usermod -md <new home directory> <username> eg: usermod -md /home/test new1
+
+
+
+
+
